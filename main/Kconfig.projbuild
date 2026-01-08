@@ -1,0 +1,15 @@
+menu "MQTT Broker Configuration"
+
+    config BROKER_HOSTNAME
+        string "Broker Hostname"
+        default "example.com"
+        help
+            Hostname of the broker to connect to
+
+    config BROKER_PORT
+        int "Broker Port"
+        default 1883
+        help
+            Port of the broker to connect to
+
+endmenu
